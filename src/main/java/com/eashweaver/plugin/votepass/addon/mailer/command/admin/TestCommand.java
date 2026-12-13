@@ -1,12 +1,12 @@
-package com.artformgames.plugin.votepass.addon.mailer.command.admin;
+package com.eashweaver.plugin.votepass.addon.mailer.command.admin;
 
 import cc.carm.lib.easyplugin.command.SimpleCompleter;
 import cc.carm.lib.easyplugin.command.SubCommand;
-import com.artformgames.plugin.votepass.addon.mailer.conf.PluginConfig;
-import com.artformgames.plugin.votepass.addon.mailer.conf.PluginMessages;
-import com.artformgames.plugin.votepass.api.data.request.RequestResult;
-import com.artformgames.plugin.votepass.addon.mailer.command.AdminCommands;
-import com.artformgames.plugin.votepass.addon.mailer.manager.MailManager;
+import com.eashweaver.plugin.votepass.addon.mailer.conf.PluginConfig;
+import com.eashweaver.plugin.votepass.addon.mailer.conf.PluginMessages;
+import com.eashweaver.plugin.votepass.api.data.request.RequestResult;
+import com.eashweaver.plugin.votepass.addon.mailer.command.AdminCommands;
+import com.eashweaver.plugin.votepass.addon.mailer.manager.MailManager;
 import org.bukkit.command.CommandSender;
 import org.bukkit.plugin.java.JavaPlugin;
 import org.jetbrains.annotations.NotNull;

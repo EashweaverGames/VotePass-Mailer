@@ -1,8 +1,8 @@
-package com.artformgames.plugin.votepass.addon.mailer.manager;
+package com.eashweaver.plugin.votepass.addon.mailer.manager;
 
-import com.artformgames.plugin.votepass.addon.mailer.Main;
-import com.artformgames.plugin.votepass.addon.mailer.conf.PluginConfig;
-import com.artformgames.plugin.votepass.api.data.request.RequestResult;
+import com.eashweaver.plugin.votepass.addon.mailer.Main;
+import com.eashweaver.plugin.votepass.addon.mailer.conf.PluginConfig;
+import com.eashweaver.plugin.votepass.api.data.request.RequestResult;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
